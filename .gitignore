@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated model and charts
+models/*.joblib
+outputs/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
